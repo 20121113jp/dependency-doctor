@@ -1,3 +1,5 @@
+Repository: https://github.com/20121113jp/dependency-doctor
+
 # Dependency Doctor
 
 **Intelligent dependency health checker & upgrade recommendation engine**
